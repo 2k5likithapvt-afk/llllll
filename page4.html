@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>💌</title>
+
+<style>
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("hello.jpg");   
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;  
+    font-family: "Verbena", sans-serif;
+}
+
+/* top-left image */
+.top-left-img {
+    position: absolute;
+    top: 20px;       
+    left: 150px;     
+    width: 250px;    
+    height: auto;    
+}
+
+/* bottom D.png */
+.bottom-d {
+    position: absolute;
+    bottom: 90px;          
+    left: 18%;             
+    transform: translateX(-50%);
+    width: 150px;          
+    height: auto;          
+}
+
+/* right-center main image (l.png) */
+.right-center-img {
+    position: absolute;
+    top: 50%;               
+    right: 90px;            
+    transform: translateY(-50%);
+    width: 550px;           
+    height: auto;           
+}
+
+/* ========================= */
+/* 15.PNG IMAGE & DIMENSIONS */
+/* ========================= */
+.fifteen-img {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 4; /* sits between m.png and l.png */
+}
+
+
+
+
+/* TEXT BOX */
+.l-text-box {
+    position: absolute;
+    top: 50%;
+    right: 178px;
+    transform: translateY(-50%);
+    width: 370px;      
+    padding: 20px;
+    color: #3c2a2a;
+    font-size: 17px;
+    line-height: 1.55;
+    font-family: "Verbena", sans-serif;
+    font-weight: bold;
+    text-align: left;
+    z-index: 5;
+    white-space: pre-line;
+}
+
+/* ========================= */
+/* INDIVIDUAL IMAGE POSITIONS */
+/* ========================= */
+
+/* D1 IMAGE */
+.d1-img {
+    position: absolute;
+    right: 90px;
+    top: 39%;    
+    width: 150px;
+    height: auto;
+}
+
+/* D2 IMAGE */
+.d2-img {
+    position: absolute;
+    right: 90px;
+    top: 10%;    
+    width: 150px;
+    height: auto;
+}
+
+/* D3 IMAGE */
+.d3-img {
+    position: absolute;
+    right: 90px;
+    top: 52%;   
+    width: 150px;
+    height: auto;
+}
+
+/* RETURN BUTTON */
+.return-button {
+    position: fixed;         
+    bottom: 20px;              
+    left: 50%;                 
+    transform: translateX(-50%);
+    background-color: #f3dada; 
+    color: #301c1c;
+    font-family: "Verbena", sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 12px 30px;
+    border-radius: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    z-index: 50;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; /* spacing between RETURN & 14.png */
+}
+
+/* 14.png ICON */
+.icon-14 {
+    width: 45px;   /* adjust size as you like */
+    height: auto;
+}
+
+.return-button:hover {
+    transform: translateX(-50%) scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+</style>
+</head>
+
+<body>
+
+<img src="m.png" class="top-left-img">
+
+
+
+<!-- l.png main image -->
+<img src="l.png" class="right-center-img">
+
+<!-- ❤️ TEXT ON L.PNG -->
+<div class="l-text-box">
+These are few of my most favourites. Whenever I feel like this distance is challenging, I look back at these. They make me feel like I'm in safe hands, YOU!
+Everyday, at the end of the day, you're the one I always get back to. You're my man, my safe place, my home.
+I really believe that manifestation works and I wish to have you in my life till the end, as a life partner! I hope we make it through everything like we always did.
+I love you. 💌
+</div>
+
+<!-- INDIVIDUAL STACKED IMAGES -->
+<img src="D1.png" class="d1-img">
+<img src="d2.png" class="d2-img">
+<img src="d3.png" class="d3-img">
+
+<!-- RETURN BUTTON WITH 14.PNG -->
+<a href="page2.html" class="return-button">
+    RETURN <img src="14.png" class="icon-14">
+</a>
+
+</body>
+</html>

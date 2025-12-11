@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>💌</title>
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-image: url("pg2bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: #d8c2a3;
+  position: relative;
+  font-family: "Verbena", sans-serif;
+}
+
+/* Top text + cat */
+.top-text-wrapper {
+  position: absolute;
+  top: 150px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-start;
+}
+
+.top-text {
+  font-size: 22px;
+  color: #160e0eda;
+  font-weight: bold;
+  white-space: nowrap;
+  background-color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+}
+
+.cat-top {
+  height: 130px;
+  margin-left: -90px;
+  margin-top: -115px;
+}
+
+/* diagonal container */
+.diagonal-buttons {
+  position: absolute;
+  top: 280px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 540px;
+  height: 400px;
+  pointer-events: none;
+}
+
+.button-pos {
+  position: absolute;
+  pointer-events: auto;
+}
+
+.button1 { top: 0; left: 0; }
+.button2 { bottom: 0; right: 0; }
+
+/* PAW BUTTON STYLING */
+.paw-button {
+  width: 380px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+/* Hover bounce */
+.paw-button:hover {
+  transform: translateY(-10px) scale(1.04);
+}
+
+/* Click bounce animation */
+@keyframes clickBounce {
+  0% { transform: scale(1); }
+  40% { transform: scale(0.9); }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.paw-button.clicked {
+  animation: clickBounce 0.3s ease;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-text-wrapper">
+  <div class="top-text">CHOOSE WHICH ONE YOU WANNA EXPLORE FIRST ♡</div>
+  <img src="cat1.png" class="cat-top" alt="cat">
+</div>
+
+<!-- Paw Buttons -->
+<div class="diagonal-buttons">
+
+  <!-- Paw Button 1 -->
+  <div class="button-pos button1">
+    <img id="btn-left" class="paw-button"
+         src="paw.png"
+         data-target="page3.html">
+  </div>
+
+  <!-- Paw Button 2 -->
+  <div class="button-pos button2">
+    <img id="btn-right" class="paw-button"
+         src="paw2.png"
+         data-target="page4.html">
+  </div>
+
+</div>
+
+<script>
+function addBounceAndNavigate(id) {
+  const btn = document.getElementById(id);
+
+  btn.addEventListener("click", function () {
+    btn.classList.add("clicked");
+
+    // Wait for animation to finish before navigating
+    setTimeout(() => {
+      window.location.href = btn.dataset.target;
+    }, 250);
+  });
+}
+
+addBounceAndNavigate("btn-left");
+addBounceAndNavigate("btn-right");
+</script>
+
+</body>
+</html>
